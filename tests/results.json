@@ -1,0 +1,765 @@
+{
+  "passed": true,
+  "cases": 93,
+  "sample_rate_hz": 32000,
+  "block_size": 48,
+  "seconds_per_case": 6,
+  "maximum_peak": 0.295145,
+  "maximum_memory_bytes": 1279168,
+  "checks": [
+    "finite outputs",
+    "audio bounded by unity",
+    "constant allocation after init",
+    "nonzero solo output",
+    "63 touch combinations",
+    "16 knob corners",
+    "light endpoints"
+  ],
+  "hardware_timing_tested": false,
+  "details": [
+    {
+      "mask": 1,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.0462788,
+      "active_rms": 0.00674227,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 2,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.126865,
+      "active_rms": 0.0286651,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 3,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.133475,
+      "active_rms": 0.0293368,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 4,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.0382863,
+      "active_rms": 0.00883331,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 5,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.0778839,
+      "active_rms": 0.0112592,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 6,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.13443,
+      "active_rms": 0.0300198,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 7,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.154957,
+      "active_rms": 0.0309638,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 8,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.0562346,
+      "active_rms": 0.00925191,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 9,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.0729546,
+      "active_rms": 0.0116493,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 10,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.148483,
+      "active_rms": 0.0298856,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 11,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.153953,
+      "active_rms": 0.0306414,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 12,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.0734646,
+      "active_rms": 0.0129825,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 13,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.088991,
+      "active_rms": 0.0148278,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 14,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.150294,
+      "active_rms": 0.0312541,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 15,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.15576,
+      "active_rms": 0.0321729,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 16,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.0341212,
+      "active_rms": 0.00690315,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 17,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.0691084,
+      "active_rms": 0.00964644,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 18,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.142607,
+      "active_rms": 0.0295519,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 19,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.143621,
+      "active_rms": 0.0301457,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 20,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.0632022,
+      "active_rms": 0.0112073,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 21,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.0985711,
+      "active_rms": 0.0131985,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 22,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.148132,
+      "active_rms": 0.0308662,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 23,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.153439,
+      "active_rms": 0.0317058,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 24,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.075425,
+      "active_rms": 0.0122489,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 25,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.0738239,
+      "active_rms": 0.0141914,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 26,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.148591,
+      "active_rms": 0.030912,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 27,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.156787,
+      "active_rms": 0.0315709,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 28,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.0843751,
+      "active_rms": 0.0152565,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 29,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.0910281,
+      "active_rms": 0.0168481,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 30,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.147528,
+      "active_rms": 0.0322328,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 31,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.158708,
+      "active_rms": 0.0330402,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 32,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.0536561,
+      "active_rms": 0.0108694,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 33,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.0954779,
+      "active_rms": 0.0150622,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 34,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.150479,
+      "active_rms": 0.0304735,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 35,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.173329,
+      "active_rms": 0.0316582,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 36,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.0828054,
+      "active_rms": 0.0140024,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 37,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.120481,
+      "active_rms": 0.0174131,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 38,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.16981,
+      "active_rms": 0.0317492,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 39,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.198777,
+      "active_rms": 0.0329905,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 40,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.0897637,
+      "active_rms": 0.0142229,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 41,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.11505,
+      "active_rms": 0.0175694,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 42,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.187861,
+      "active_rms": 0.031613,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 43,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.197486,
+      "active_rms": 0.0327699,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 44,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.105699,
+      "active_rms": 0.0168761,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 45,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.131737,
+      "active_rms": 0.0198058,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 46,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.189816,
+      "active_rms": 0.0329003,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 47,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.200778,
+      "active_rms": 0.034125,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 48,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.0796517,
+      "active_rms": 0.0130227,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 49,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.116078,
+      "active_rms": 0.0167277,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 50,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.164132,
+      "active_rms": 0.0313945,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 51,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.18549,
+      "active_rms": 0.0325905,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 52,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.10959,
+      "active_rms": 0.01573,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 53,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.131831,
+      "active_rms": 0.0188367,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 54,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.179113,
+      "active_rms": 0.0326334,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 55,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.209703,
+      "active_rms": 0.0338798,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 56,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.092221,
+      "active_rms": 0.0163365,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 57,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.127988,
+      "active_rms": 0.0192394,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 58,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.187063,
+      "active_rms": 0.0325972,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 59,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.195958,
+      "active_rms": 0.0336677,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 60,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.109648,
+      "active_rms": 0.0186927,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 61,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.146544,
+      "active_rms": 0.0212901,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 62,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.187693,
+      "active_rms": 0.0338459,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 63,
+      "corner": -1,
+      "light": 0.5,
+      "peak": 0.200346,
+      "active_rms": 0.0349699,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 63,
+      "corner": 0,
+      "light": 0.5,
+      "peak": 0.201102,
+      "active_rms": 0.0436009,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 63,
+      "corner": 1,
+      "light": 0.5,
+      "peak": 0.264956,
+      "active_rms": 0.0533312,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 63,
+      "corner": 2,
+      "light": 0.5,
+      "peak": 0.198031,
+      "active_rms": 0.0537373,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 63,
+      "corner": 3,
+      "light": 0.5,
+      "peak": 0.295145,
+      "active_rms": 0.0589651,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 63,
+      "corner": 4,
+      "light": 0.5,
+      "peak": 0.268553,
+      "active_rms": 0.041747,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 63,
+      "corner": 5,
+      "light": 0.5,
+      "peak": 0.206702,
+      "active_rms": 0.0417521,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 63,
+      "corner": 6,
+      "light": 0.5,
+      "peak": 0.250054,
+      "active_rms": 0.0496509,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 63,
+      "corner": 7,
+      "light": 0.5,
+      "peak": 0.223003,
+      "active_rms": 0.0486861,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 63,
+      "corner": 8,
+      "light": 0.5,
+      "peak": 0.262592,
+      "active_rms": 0.0584257,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 63,
+      "corner": 9,
+      "light": 0.5,
+      "peak": 0.255478,
+      "active_rms": 0.050004,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 63,
+      "corner": 10,
+      "light": 0.5,
+      "peak": 0.252467,
+      "active_rms": 0.0590678,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 63,
+      "corner": 11,
+      "light": 0.5,
+      "peak": 0.287185,
+      "active_rms": 0.0595124,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 63,
+      "corner": 12,
+      "light": 0.5,
+      "peak": 0.221162,
+      "active_rms": 0.0459932,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 63,
+      "corner": 13,
+      "light": 0.5,
+      "peak": 0.242623,
+      "active_rms": 0.0471605,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 63,
+      "corner": 14,
+      "light": 0.5,
+      "peak": 0.281677,
+      "active_rms": 0.0476807,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 63,
+      "corner": 15,
+      "light": 0.5,
+      "peak": 0.281252,
+      "active_rms": 0.0477398,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 1,
+      "corner": -1,
+      "light": 0,
+      "peak": 0.0438578,
+      "active_rms": 0.00650051,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 1,
+      "corner": -1,
+      "light": 1,
+      "peak": 0.000113169,
+      "active_rms": 8.96476e-06,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 2,
+      "corner": -1,
+      "light": 0,
+      "peak": 0.125992,
+      "active_rms": 0.0283933,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 2,
+      "corner": -1,
+      "light": 1,
+      "peak": 0.000192535,
+      "active_rms": 2.60219e-05,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 4,
+      "corner": -1,
+      "light": 0,
+      "peak": 0.000104746,
+      "active_rms": 2.41125e-05,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 4,
+      "corner": -1,
+      "light": 1,
+      "peak": 0.000728449,
+      "active_rms": 8.5594e-05,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 8,
+      "corner": -1,
+      "light": 0,
+      "peak": 0.0368692,
+      "active_rms": 0.0076489,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 8,
+      "corner": -1,
+      "light": 1,
+      "peak": 0.0100252,
+      "active_rms": 0.00204818,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 16,
+      "corner": -1,
+      "light": 0,
+      "peak": 0.000372972,
+      "active_rms": 7.72155e-05,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 16,
+      "corner": -1,
+      "light": 1,
+      "peak": 0.000207614,
+      "active_rms": 3.97423e-05,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 32,
+      "corner": -1,
+      "light": 0,
+      "peak": 0.0379261,
+      "active_rms": 0.00685505,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 32,
+      "corner": -1,
+      "light": 1,
+      "peak": 0.00028002,
+      "active_rms": 1.90252e-05,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 63,
+      "corner": -1,
+      "light": 0,
+      "peak": 0.160324,
+      "active_rms": 0.0308141,
+      "memory_bytes": 1279168
+    },
+    {
+      "mask": 63,
+      "corner": -1,
+      "light": 1,
+      "peak": 0.0105744,
+      "active_rms": 0.00205893,
+      "memory_bytes": 1279168
+    }
+  ]
+}

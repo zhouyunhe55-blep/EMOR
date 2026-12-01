@@ -1,0 +1,70 @@
+{
+  "edition": "standalone-single-rgb",
+  "board": "Daisy Seed3",
+  "sample_rate_hz": 32000,
+  "block_size": 48,
+  "flash_address": "0x08000000",
+  "physical_pins": {
+    "touch_a_to_f": [
+      7,
+      8,
+      9,
+      5,
+      11,
+      12
+    ],
+    "pitch_material_motion_coupling": [
+      23,
+      24,
+      25,
+      26
+    ],
+    "light_out": 28,
+    "rgb": {
+      "R": 34,
+      "G": 33,
+      "B": 29
+    }
+  },
+  "libDaisy_commit": "1289a000bc29dae1bc0ed4129cfa2df40ef71574",
+  "compiler": "Arm GNU Toolchain 13.2.Rel1",
+  "hardware_tested_after_packaging": false,
+  "changes": [
+    "Removed patch comments, UI captions and subpatch titles.",
+    "Retained functional object text and messages.",
+    "One cyan RGB output.",
+    "DSP source and Gen audio graph preserved."
+  ],
+  "prepackaging_dsp_sha256": "890eca4634b885d405f17d2163ec4b702fe260af7b004a1ee41adf5f5516f5e1",
+  "binary_sha256": "8ebc43d69e3098d5f1c9fbd59509b4492a44cb3eb21f6481f07f706a7a50e5e7",
+  "binary_bytes": 116804,
+  "arm_compile_passed": true,
+  "flash_used_bytes": 116804,
+  "sdram_reserved_bytes": 4194304,
+  "host_dsp_checks_passed": true,
+  "host_dsp_cases": 93,
+  "gen_graph_unchanged": true,
+  "source_sha256": {
+    "firmware/EMOR/EMOR.cpp": "73726e09c6fb7992f6eb4991ee20a6501488c00a43f02af507f4579520701866",
+    "firmware/EMOR/Makefile": "dd2dc0111bc5d3033777dacc59cbf02e32548a0f607a4e71bfc4199f4975ca9b",
+    "firmware/EMOR/dsp.cpp": "522b85f183d7570f62f7ad8a5923c7b7669c5baa871404f7e4a02784b38e5fac",
+    "firmware/EMOR/dsp.h": "598af2f230c7f41357de955a5bbe37ee06114c5981139e47083dc87bd5aa902f",
+    "firmware/EMOR/emor_math.cpp": "5ee4957b03129f50b83095a882508dca6d2de6c9e8d0c673d7ec0fae49ee27d0",
+    "firmware/EMOR/gen/emor.h": "f5cfb4b0a4e9a3112e93a16076a873f2ce05695aaf03415592dcd130ec4fded3",
+    "firmware/EMOR/gen/emor_dsp.cpp": "890eca4634b885d405f17d2163ec4b702fe260af7b004a1ee41adf5f5516f5e1",
+    "firmware/EMOR/gen/emor_math.h": "d3a0387237233cdcac2c5edb60c9f3ddb6cdce05743e4f61709e6c5664a4eff2",
+    "firmware/EMOR/gen/gen_dsp/genlib.cpp": "d61c5c3c1a951db1a79e00dddf724335c5c971174dbf6d87cc2e3a9fc2805612",
+    "firmware/EMOR/gen/gen_dsp/genlib.h": "2672ad601db2d7410df8cc3ee88b6f4890c925108ca0d49be152850f4daf3c46",
+    "firmware/EMOR/gen/gen_dsp/genlib_common.h": "540c4dee067f0cf40282c2cc7da12342bb8e805367d1a1ba53bec8d5cf6a8c13",
+    "firmware/EMOR/gen/gen_dsp/genlib_common_win.h": "e4bcc568007d63e36272665093841d1e7ea784be39357f62d9d5b4a94ff8795e",
+    "firmware/EMOR/gen/gen_dsp/genlib_exportfunctions.h": "a4bf46010217fcbc1564f500e342603ce1adfb577d333328458aa5e1797658f8",
+    "firmware/EMOR/gen/gen_dsp/genlib_ops.h": "3b0ed82bc67a3d775627dd06e2842527cfbc526c9dd7c05cbcabed01a457d371",
+    "firmware/EMOR/gen/gen_dsp/genlib_platform.h": "c12eb9bedac8727cd0b59163cd90873fd94fa90176db50b710924ebc72d5eddc",
+    "firmware/EMOR/gen/gen_dsp/json.c": "8d27651d7db944c1b5a1fde491046998ee780a9d4cb93bce9e2d948a624ee6f9",
+    "firmware/EMOR/gen/gen_dsp/json.h": "8edbf271949c7dde3c64b479fe2dc776a2c3b9d9fe391021b315a84c4e7cc3b2",
+    "firmware/EMOR/gen/gen_dsp/json_builder.c": "911fefc6c9ef11bda1098fd1f29b6f3ee62fe39d3f3c043542c56c856cb8d039",
+    "firmware/EMOR/gen/gen_dsp/json_builder.h": "c354433c2c9c3a2ea2964083a94884862b8bcafc29f8e50f4b3dc8c7fd1a0111",
+    "firmware/EMOR/gen_runtime.cpp": "57b41dee581c0439b854456829cade4e6711999c963a21e41f0e1824720a5298",
+    "max/emor_core.gendsp": "6a888d260c11f5329edf25c7d5abf211fed0484aed672d14e86a90182737125f"
+  }
+}

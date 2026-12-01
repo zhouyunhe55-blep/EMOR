@@ -1,0 +1,16 @@
+*.md text eol=lf
+*.py text eol=lf
+*.cpp text eol=lf
+*.h text eol=lf
+*.maxpat text eol=lf
+*.gendsp text eol=lf
+*.maxproj text eol=lf
+*.json text eol=lf
+*.bin binary
+*.eprj2 binary
+*.xlsx binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.mp4 binary
+firmware/EMOR/gen/** -text -whitespace linguist-generated=true
