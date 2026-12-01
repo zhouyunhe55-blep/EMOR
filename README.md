@@ -1,6 +1,6 @@
 # EMOR
 
-An experimental touch and light-controlled synthesizer built with Max/Gen and Daisy Seed3.
+An experimental touch and light-controlled synthesizer built with Max/Gen~ and Daisy Seed3.
 
 ![EMOR breadboard prototype](media/prototype.jpg)
 
