@@ -62,7 +62,6 @@ EMOR explores a synthesizer as a set of relationships that can be disturbed and 
 - [Cycling '74 Max and Gen](https://cycling74.com/products/max): patching environment and generated DSP runtime.
 - [Daisy Seed3](https://daisy.audio/) and [libDaisy](https://github.com/daisyaudio/libDaisy): embedded audio platform and hardware library.
 - [NASA sonifications](https://science.nasa.gov/mission/hubble/multimedia/sonifications/): a reference for translating astronomical phenomena and data into sound, rather than literal sound travelling through a vacuum.
-- [Outer Wilds](https://www.mobiusdigitalgames.com/outer-wilds.html): an imaginative reference for curiosity, distance and uncertainty.
 - [Black-hole sound demonstration in Max/MSP](https://www.bilibili.com/video/BV1qTSaBrE6e/): an early timbral reference. EMOR uses its own Gen synthesis structure; it is not an identical reconstruction of the video's spectral-processing patch.
 
 Third-party notices are preserved in the source files and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
